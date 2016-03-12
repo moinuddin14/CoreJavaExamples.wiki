@@ -4,8 +4,8 @@
 
 >### Refer to the package com.core.java.basics.examples for the examples
 
-Collection vs Collections
-1. Lists  
+1. Collection vs Collections  
+2. Lists  
      ArrayList  
      LinkedList  
      ListIterator  
