@@ -5,26 +5,26 @@
 >### Refer to the package com.core.java.basics.examples for the examples
 
 1. Collection vs Collections  
-2. Lists  
+2. Legacy Vector  
+3. Lists  
       * ArrayList  
       * LinkedList  
       * ListIterator  
-3. Sets  
+4. Sets  
       * HashSet  
       * LinkedHashSet  
       * TreeSet  
-4. Maps  
+5. Maps  
       * Map Interface  
       * HashMap  
       * LinkedHashMap  
       * TreeMap  
-5. Queues  
+6. Queues  
 
-6. Sorting  
+7. Sorting  
 
-7. Comparable vs Comparator  
+8. Comparable vs Comparator  
 
-8. Legacy Vector  
 
 
 
