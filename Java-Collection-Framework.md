@@ -6,7 +6,7 @@
 
 1. Collection vs Collections  
 2. Lists  
-     ArrayList  
-     LinkedList  
-     ListIterator  
+      * ArrayList  
+*       LinkedList  
+*       ListIterator  
 
